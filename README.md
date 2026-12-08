@@ -24,8 +24,8 @@ Rust port of [jeffersongoncalves/laravel-scanner-guard-caddy](https://github.com
 
 ```toml
 [dependencies]
-laravel-rust-scanner-guard = "0.2"
-laravel-rust-scanner-guard-caddy = "0.2"
+jeffersongoncalves-laravel-rust-scanner-guard = "0.2"
+jeffersongoncalves-laravel-rust-scanner-guard-caddy = "0.2"
 ```
 
 ```rust
